@@ -21,6 +21,15 @@ Accept a .md attachment, a named .md file or Markdown pasted as the draft. An op
 
 Specialist commands apply edits within their named scope. Invoke any other checks necessary to make those edits sound. Record unrelated findings separately for the author. An explicit diagnostic or suggestion request controls the deliverable even when the author names a specialist. If given a draft with no requested action, start with diagnosis.
 
+## Screen the example library on every invocation
+
+Run this step for every command and for the default diagnosis. When the request does not yet identify a draft or genre, defer selection until the author supplies enough context.
+
+1. Identify the genre, language, audience, purpose and requested edit for the current draft or passage. Reassess these when the task changes. A technical abstract and a personal anecdote in the same draft may need different examples.
+2. Open the [genre index](examples/historical/README.md) and screen for relevant categories in `examples/`. Prefer the same genre and language, then choose one or two entries that address the specific writing problem. Open the selected note and read the relevant entry before using it. For an interview-based draft or a question about the review format, the [worked interview review](examples/interviews.review.md) is also available.
+3. Apply a technique only where it helps the current reader within the chosen command’s scope. In the review, identify the example by title and note ID when available, link to the note and explain which technique informed the advice. Use the author’s own facts, evidence and wording. An example from this library supplies editorial guidance. Claims in the draft still require their own sources, and library entries never become new citations automatically.
+4. If there is no useful match, continue with the core checks. If the library is unavailable in paste-only mode, use the core checks and mention the limitation only if it affects the requested work. Report only examples actually consulted.
+
 ## Read in context
 
 1. Identify the audience, purpose and genre from the request or draft. Use a supplied sample for register, rhythm, first person and local vocabulary. Keep deliberate repetition when it advances a thought. A scientific limitation, a repeated technical term and a line of dialogue can all sound unusual for good reasons.
@@ -55,8 +64,6 @@ Use this table during diagnosis and revision, then consult the numbered Chinese 
 
 These are original bilingual editing examples. The research motivates inspecting repetition and relevance in context. The writing guides motivate cutting dispensable words and replacing clichés with details the author supplies. [SlopBench](https://arxiv.org/abs/2609.33905) · [Measuring AI Slop in Text](https://arxiv.org/abs/2509.19163) · [矽基前沿](https://signals.tw/articles/what-is-ai-slop/) · [Purdue OWL](https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/eliminating_words.html) · [UNC Writing Center](https://writingcenter.unc.edu/tips-and-tools/cliches/)
 
-For an author who asks for style guidance, or when a catalogue phrase may be doing deliberate work, consult the optional [historical style examples](examples/historical/README.md). Choose a reading in the draft’s genre and language when available. Name the specific technique and its effect in the review. Test it on material already in the draft; preserve the author’s facts, evidence, voice and the selected command’s scope. In paste-only mode the core instructions still work without this library.
-
 ## Select the relevant genre checks
 
 - For a public notice or work instruction, identify who must do what and when. Put the action where the intended reader can find it. Explain an abbreviation only if the audience needs it.
@@ -67,7 +74,7 @@ For an author who asks for style guidance, or when a catalogue phrase may be doi
 
 ## Protect document and reader
 
-Preserve verbatim quotations, code (inline and fenced), URLs, citation identifiers, front matter and literal examples. Flag issues there in the review. Preserve table columns, list nesting, reference definitions, footnote targets and links. Keep a linked heading if renaming it could break an anchor. Move attached citations and footnote markers with their claims. Sources and local tools are optional. Use installed local Harper for English, local LanguageTool for basic proofreading in a supported language, Vale for the author's configured style rules, or proselint for English usage suggestions. Check each finding in context. Never submit drafts to remote proofreaders, detectors or analytics as part of this workflow. State which tools actually ran.
+Preserve verbatim quotations, code (inline and fenced), URLs, citation identifiers, front matter and literal examples. Flag issues there in the review. Preserve table columns, list nesting, reference definitions, footnote targets and links. Keep a linked heading if renaming it could break an anchor. Move attached citations and footnote markers with their claims. External source lookup and local proofreading tools are optional. Use installed local Harper for English, local LanguageTool for basic proofreading in a supported language, Vale for the author's configured style rules, or proselint for English usage suggestions. Check each finding in context. Never submit drafts to remote proofreaders, detectors or analytics as part of this workflow. State which tools actually ran.
 
 ## Deliver and verify
 
