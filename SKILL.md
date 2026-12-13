@@ -55,6 +55,8 @@ Use this table during diagnosis and revision, then consult the numbered Chinese 
 
 These are original bilingual editing examples. The research motivates inspecting repetition and relevance in context. The writing guides motivate cutting dispensable words and replacing clichés with details the author supplies. [SlopBench](https://arxiv.org/abs/2609.33905) · [Measuring AI Slop in Text](https://arxiv.org/abs/2509.19163) · [矽基前沿](https://signals.tw/articles/what-is-ai-slop/) · [Purdue OWL](https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/eliminating_words.html) · [UNC Writing Center](https://writingcenter.unc.edu/tips-and-tools/cliches/)
 
+For an author who asks for style guidance, or when a catalogue phrase may be doing deliberate work, consult the optional [historical style examples](examples/historical/README.md). Choose a reading in the draft’s genre and language when available. Name the specific technique and its effect in the review. Test it on material already in the draft; preserve the author’s facts, evidence, voice and the selected command’s scope. In paste-only mode the core instructions still work without this library.
+
 ## Select the relevant genre checks
 
 - For a public notice or work instruction, identify who must do what and when. Put the action where the intended reader can find it. Explain an abbreviation only if the audience needs it.
