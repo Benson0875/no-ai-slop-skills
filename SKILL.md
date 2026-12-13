@@ -30,6 +30,31 @@ Specialist commands apply edits within their named scope. Invoke any other check
 5. For English, check articles by sound and context, countability, agreement with the actual subject, modifier attachment, pronoun antecedents, preposition meaning, verb forms and tense sequence. Keep a passive construction when the agent is unknown or the topic needs continuity. For Traditional Chinese, check repeated abstract nouns, ungrounded intensifiers, ambiguous omitted subjects and translated-sounding connectors in context. Preserve regional usage and mixed technical terms. Edit each passage in its own language.
 6. Let facts, quotations and the author's degree of certainty govern every edit. For discretionary style, prefer the stated audience and task, then the author’s established practice, then general guidance. For MLA requested or clearly in use, match each citation to its Works Cited entry, check locator and source type, and flag missing fields. Preserve other citation systems.
 
+## 中英文常見套語 · Phrases to check
+
+Use this table during diagnosis and revision. In your own replacements, **never add** an empty opener, an unsupported appeal to authority, or a stronger claim to make a sentence sound polished. For existing prose, show the phrase in context and apply the selected command’s scope. Use the removal test: if deleting a phrase preserves the claim, emphasis, logic and useful orientation, cut it. If the claim itself lacks support, flag it for the author.
+
+| Pattern | 繁體中文例子 | English examples | What to check or change |
+|---|---|---|---|
+| Generic opening | 在這個日新月異的時代、隨著科技的蓬勃發展 | in today's rapidly evolving world, in an ever-changing landscape | If the era has no bearing on the claim, start at the first specific event or finding. Keep a time frame that defines the study period. |
+| Announcing importance | 值得一提的是、不言而喻、眾所周知 | it is worth noting that, needless to say, as we all know | State the observation directly. If it qualifies an earlier result, preserve the qualification and explain its consequence. |
+| Inflated significance | 具有深遠意義、扮演舉足輕重的角色、開創全新篇章 | has far-reaching implications, plays a pivotal role, marks a new era | Ask what changed, for whom. Use a consequence already in the draft. If the consequence is the author's claim and evidence is missing, ask for it. |
+| Vague authority or certainty | 大量研究表明、專家一致認為、這充分證明 | a wealth of research shows, experts agree, this conclusively proves | Trace the attribution to an identifiable source. Preserve its population and strength. Ask for a citation or clarification if the record is missing. |
+| Abstract promotional verbs | 全面賦能、深度融合、打造生態系 | empower stakeholders, unlock potential, leverage synergies | Identify the actor, action and object the draft actually names. Keep an established technical term when it identifies a particular mechanism. |
+| Empty roadmap or recap | 接下來讓我們深入探討、綜上所述、總而言之 | let us delve into, in conclusion, taken together | Compare with the heading and adjacent text. Remove a preview that repeats the heading. Keep a synthesis that draws several findings together. |
+| Mechanical transitions | 首先…其次…最後、此外…此外…此外 | firstly…secondly…finally, furthermore at every paragraph opening | Check whether order matters or the relationship changes. Preserve sequence markers in instructions. In an argument, name the actual dependency or contrast. |
+| Formulaic emphasis | 不僅…更…、不只是…更是… | not only…but also, more than just… | If both halves restate one idea, keep the precise half. Preserve two genuinely distinct effects or a deliberate parallel in the author's voice. |
+
+**Worked edits / 改寫與理由**
+
+- 「值得一提的是，12 位受訪者中只有 3 位提到夜班。」→「12 位受訪者中只有 3 位提到夜班。」起句只預告重要性；保留「只有」與分母，讀者仍能看出比例限制。
+- “In today’s rapidly evolving world, the library closes at six on Fridays.” → “The library closes at six on Fridays.” The opening gives no information about the Friday schedule.
+- 「本方案全面賦能店員：店員現在可自行辦理退貨。」→「店員現在可自行辦理退貨。」後半句已說清楚誰取得了哪項權限。
+- “Experts agree that all patients benefit.” → **Author decision.** Which source reports a benefit, and for which patients? Removing “Experts agree” would leave the universal claim unsupported.
+- **Keep / 保留** “Taken together, the two logs cover all six shifts: each records three different shifts.” The phrase signals why both records are needed. Likewise, keep「首先關閉電源，再拆下外蓋」when the order is essential. Leave any of the listed expressions intact inside direct quotations and code.
+
+These are original bilingual editing examples. The research motivates inspecting repetition and relevance in context. The writing guides motivate cutting dispensable words and replacing clichés with details the author supplies. [SlopBench](https://arxiv.org/abs/2609.33905) · [Measuring AI Slop in Text](https://arxiv.org/abs/2509.19163) · [矽基前沿](https://signals.tw/articles/what-is-ai-slop/) · [Purdue OWL](https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/eliminating_words.html) · [UNC Writing Center](https://writingcenter.unc.edu/tips-and-tools/cliches/)
+
 ## Select the relevant genre checks
 
 - For a public notice or work instruction, identify who must do what and when. Put the action where the intended reader can find it. Explain an abbreviation only if the audience needs it.
