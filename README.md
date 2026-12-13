@@ -2,7 +2,9 @@
 
 用 Markdown 指令校訂繁體中文、英文及中英混合稿件。適用學術與一般文章。每筆診斷指出原句、讀者遇到的問題及可採取的改法。修訂稿與修改理由分開交付。
 
-[歷史寫作風格範例庫](examples/historical/README.md)可按文體查找小說、論文、訪談、書信等作品。每筆註明讀了哪裡、作者如何安排文字，以及可借用的寫法。 每次喚醒時，Skill 會依稿件文體、語言及本輪修改目的篩選範例。實際借用的寫法會記在修改紀錄。
+[歷史寫作風格範例庫](examples/historical/README.md)可按文體查找小說、論文、訪談、書信等作品。每筆註明讀了哪裡、作者如何安排文字，以及可借用的寫法。每次喚醒會依文體、語言和修改目的判斷是否需要查範例。實際借用的寫法會記在修改紀錄。
+
+中英文共 200 條規則可按需查閱。使用網頁版時，可把相關小節另貼到同一則對話。 [繁體中文規則](references/usage-zh.md) · [英文規則](references/usage-en.md)
 
 ## 中文使用說明
 
@@ -17,7 +19,7 @@
 |---|---|
 | /diagnose | 定位問題並解釋閱讀困難 |
 | /suggest | 逐處給建議改句與理由 |
-| /revise | 全面修訂並附逐項紀錄 |
+| /revise | 修訂並附簡短紀錄，可要求完整追蹤 |
 | /tighten | 精簡冗詞與重複論點 |
 | /structure | 調整段落順序、銜接及證據位置 |
 | /evidence | 核對主張範圍、證據與引註 |
@@ -31,7 +33,7 @@
 
 Browse the [historical style library](examples/historical/README.md) for passage-level notes and original examples of editing for different genres.
 
-The core skill includes 100 Traditional Chinese and 100 English usage checks, each with context and an editing decision.
+Consult the relevant topic as needed. In a paste-only chat, add that topic to the conversation. [Traditional Chinese catalogue](references/usage-zh.md) · [English catalogue](references/usage-en.md)
 
 Edit academic or general Markdown in English, Traditional Chinese or both. A finding identifies the passage, explains the reader’s difficulty and gives a next action. The author retains control over unresolved contradictions, missing evidence and changes of position.
 

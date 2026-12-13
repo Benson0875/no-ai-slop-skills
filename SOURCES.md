@@ -2,6 +2,12 @@
 
 核對日期為 2026-12-13。第一輪的 101 個不同網址逐項保留，兩處黏連網址已拆開。四個 GitHub 專案同時出現在原始推薦及文獻清單。下方「應用」是本專案的編輯決策。索引頁按索引用途閱讀。影片採逐字稿，舊網址的替代材料分開標明。
 
+## 寫法範例與規則的背景
+
+[SlopBench](https://arxiv.org/abs/2609.33905)、[Measuring AI “Slop” in Text](https://arxiv.org/abs/2509.19163) 與[矽基前沿](https://signals.tw/articles/what-is-ai-slop/)提供辨識重複或空泛文字的背景。範例中的編輯判斷以該段實際作用為依據。
+
+中文的刪贅與語境判斷可對照[臺大寫作教學中心的語感指南](https://awec.ntu.edu.tw/教學資源/寫作十大重點-2/單元八-語感-language-sense/)。英文的字句精簡與證據限定可對照 [Purdue OWL](https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/eliminating_words.html) 與 [UNC Writing Center](https://writingcenter.unc.edu/tips-and-tools/qualifiers/)。兩份清單的例句與操作建議由本專案編寫。
+
 ## 原始優先度與用途
 
 | 分類 | 用途 | 優先度 |
