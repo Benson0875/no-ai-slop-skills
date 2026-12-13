@@ -2,6 +2,8 @@
 
 用 Markdown 指令校訂繁體中文、英文及中英混合稿件。適用學術與一般文章。每筆診斷指出原句、讀者遇到的問題及可採取的改法。修訂稿與修改理由分開交付。
 
+核心指令內含[繁體中文 100 項](SKILL.md#繁體中文-100-項)與[英文 100 項](SKILL.md#english-usage--100-entries)用字與句法檢查，每項附適用條件與改法。
+
 ## 中文使用說明
 
 支援 Skill 的環境可將本專案以 `no-ai-slop-skills` 資料夾放入該工具的 skills 目錄，讓工具載入根目錄的 SKILL.md。一般聊天介面可開啟 [SKILL.md](SKILL.md)，貼入全文，再附上 .md 檔案或貼上 Markdown 原稿。斜線指令是模型閱讀的文字，無須註冊指令或安裝校稿工具。
@@ -26,6 +28,8 @@
 檔案模式保留原稿，修訂輸出同目錄的 `原名.revised.md` 與 `原名.review.md`。診斷與建議只產生 review。遇到同名輸出時使用下一個可用編號。貼文或無法寫檔的環境在對話中輸出。可依序比較[示例原稿](examples/interviews.md)、[修訂稿](examples/interviews.revised.md)與[逐項修改紀錄](examples/interviews.review.md)。
 
 ## English guide
+
+The core skill includes 100 Traditional Chinese and 100 English usage checks, each with context and an editing decision.
 
 Edit academic or general Markdown in English, Traditional Chinese or both. A finding identifies the passage, explains the reader’s difficulty and gives a next action. The author retains control over unresolved contradictions, missing evidence and changes of position.
 
